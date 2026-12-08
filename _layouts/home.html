@@ -9,7 +9,8 @@ layout: default
     <img class="hero-art" src="{{ '/assets/img/church.jpg' | relative_url }}" width="695" height="987" alt="{{ t.home.art_alt }}">
     <div class="hero-text">
       <p class="eyebrow">{{ t.home.eyebrow }}</p>
-      <h1>{{ site.couple }}</h1>
+      {% assign names = site.couple | split: " & " %}
+      <h1>{% for n in names %}{% unless forloop.first %}<br>&amp; {% endunless %}<span class="name">{{ n }}</span>{% endfor %}</h1>
       <p class="when">{% include date.html date=site.date %}<br>{{ site.venue.city }}</p>
       {% if rsvp %}<a class="btn" href="{{ rsvp.url | relative_url }}">{{ t.nav.rsvp }}</a>{% endif %}
     </div>

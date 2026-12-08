@@ -136,10 +136,10 @@ main.page-home { max-width: none; padding: 0 0 4rem; }
   width: min(100%, 420px);
   height: auto;
 }
-.hero-text { max-width: 26rem; }
+.hero-text { max-width: 30rem; }
 .hero h1 {
   font-weight: 400;
-  font-size: clamp(2.3rem, 8vw, 3.9rem);
+  font-size: clamp(2rem, 6vw, 3rem);
   line-height: 1.1;
   margin: 0.15em 0 0.3em;
 }
