@@ -7,17 +7,12 @@ order: 2
 permalink: /pl/plan-dnia/
 ---
 
-## Sobota, [12 czerwca 2027]
+## Sobota, 31 lipca 2027
 
 <ol class="timeline">
-  <li><time>15:00</time><div><strong>Ceremonia</strong><span>[Kościół lub miejsce], [adres]</span></div></li>
-  <li><time>16:30</time><div><strong>Lampka wina i zdjęcia</strong><span>[Miejsce przyjęcia]</span></div></li>
-  <li><time>18:00</time><div><strong>Kolacja</strong><span>[Miejsce przyjęcia]</span></div></li>
-  <li><time>20:00</time><div><strong>Pierwszy taniec i zabawa</strong><span>Do białego rana!</span></div></li>
+  <li><time>15:30</time><div><strong>Msza święta i uroczystość zaślubin</strong><span>Kościół św. Michała Archanioła, ul. Kościelna 39, 34-434 Dębno</span></div></li>
+  <li><time>Potem</time><div><strong>Przejazd autokarem na przyjęcie</strong><span>Z kościoła do Karczmy Koliba</span></div></li>
+  <li><time>Potem</time><div><strong>Przyjęcie weselne</strong><span>Karczma Koliba, ul. Kamieniarska 30a, 34-440 Kluszkowce</span></div></li>
 </ol>
 
-## Niedziela, [13 czerwca 2027]
-
-<ol class="timeline">
-  <li><time>13:00</time><div><strong>Poprawiny</strong><span>Luźny obiad dla wszystkich, którzy dotrwają.</span></div></li>
-</ol>
+Dokładniejsze godziny, w tym odjazdy autokarów, podamy bliżej terminu.

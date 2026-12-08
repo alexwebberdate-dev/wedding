@@ -6,7 +6,7 @@ layout: default
 <section class="hero">
   <p class="eyebrow">{{ t.home.eyebrow }}</p>
   <h1>{{ site.couple }}</h1>
-  <p class="when">{% include date.html date=site.date %} · {{ site.venue.name }}, {{ site.venue.city }}</p>
+  <p class="when">{% include date.html date=site.date %} · {{ site.venue.city }}</p>
   {% if rsvp %}<a class="btn" href="{{ rsvp.url | relative_url }}">{{ t.nav.rsvp }}</a>{% endif %}
 </section>
 <div class="prose">

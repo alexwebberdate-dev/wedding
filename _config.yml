@@ -2,12 +2,11 @@
 #  Wedding site settings: edit these first
 # ---------------------------------------------------------------
 couple: "Aleksandra & Alexander"
-title: "Name & Name"
+title: "Aleksandra & Alexander"
 date: 2027-07-31           # wedding day (YYYY-MM-DD)
 rsvp_deadline: 2027-03-31  # shown on the RSVP page
 venue:
-  name: "[Venue name]"
-  city: "[City]"
+  city: "Dębno Podhalańskie"   # shown under your names on the home page
 
 # Paste your Google Apps Script web app URL here (see README, step 2).
 # Until it's set, the RSVP form shows a "not connected" message.

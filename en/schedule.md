@@ -7,17 +7,12 @@ order: 2
 permalink: /en/schedule/
 ---
 
-## Saturday, [12 June 2027]
+## Saturday, 31 July 2027
 
 <ol class="timeline">
-  <li><time>15:00</time><div><strong>Ceremony</strong><span>[Church or venue name], [address]</span></div></li>
-  <li><time>16:30</time><div><strong>Drinks &amp; photos</strong><span>[Reception venue]</span></div></li>
-  <li><time>18:00</time><div><strong>Dinner</strong><span>[Reception venue]</span></div></li>
-  <li><time>20:00</time><div><strong>First dance &amp; party</strong><span>Until late!</span></div></li>
+  <li><time>15:30</time><div><strong>Holy Mass &amp; wedding ceremony</strong><span>St Michael the Archangel's Church, ul. Kościelna 39, 34-434 Dębno</span></div></li>
+  <li><time>After</time><div><strong>Coaches to the reception</strong><span>From the church to Karczma Koliba</span></div></li>
+  <li><time>After</time><div><strong>Wedding reception</strong><span>Karczma Koliba, ul. Kamieniarska 30a, 34-440 Kluszkowce</span></div></li>
 </ol>
 
-## Sunday, [13 June 2027]
-
-<ol class="timeline">
-  <li><time>13:00</time><div><strong>Poprawiny</strong><span>The Polish day-after party: a relaxed lunch for anyone still standing.</span></div></li>
-</ol>
+We'll add more timings, including coach departure times, closer to the day.
