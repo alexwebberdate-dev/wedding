@@ -2,6 +2,7 @@
 #  Wedding site settings: edit these first
 # ---------------------------------------------------------------
 couple: "Aleksandra Włodzimirow & Alexander Webber-Date"
+couple_short: "Aleksandra & Alexander"   # shown in the top bar
 title: "Aleksandra Włodzimirow & Alexander Webber-Date"
 date: 2027-07-31           # wedding day (YYYY-MM-DD)
 rsvp_deadline: 2027-03-31  # shown on the RSVP page

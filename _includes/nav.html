@@ -6,7 +6,7 @@
       <source srcset="{{ '/assets/img/monogram-light.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
       <img src="{{ '/assets/img/monogram.svg' | relative_url }}" alt="" width="40" height="40">
     </picture>
-    {{ site.couple }}
+    {{ site.couple_short | default: site.couple }}
   </a>
   <nav aria-label="Main">
     {% for p in navpages %}
