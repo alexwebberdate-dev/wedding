@@ -39,7 +39,7 @@ If you edit `Code.gs` later, use **Deploy → Manage deployments → Edit → Ne
 Add a second tab and paste this formula:
 
 ```
-=QUERY(RSVPs!A:I, "select E, count(D) where C = 'yes' group by E label count(D) 'Guests'", 1)
+=QUERY(RSVPs!A:L, "select E, count(D) where C = 'yes' group by E label count(D) 'Guests'", 1)
 ```
 
 For a list of dietary needs only, use this one:
@@ -47,6 +47,16 @@ For a list of dietary needs only, use this one:
 ```
 =FILTER(RSVPs!D:F, RSVPs!F:F <> "")
 ```
+
+### Coach seats
+
+Columns G, H and I hold "yes" for each guest who wants that coach. To count seats, use:
+
+```
+=COUNTIF(RSVPs!G:G, "yes")
+```
+
+(Use `H:H` and `I:I` for the other two coaches.) To change the coach options, edit `coaches` in `_data/wedding.yml` and `COACHES` in `apps-script/Code.gs` together.
 
 ## 3. Publish it for free
 

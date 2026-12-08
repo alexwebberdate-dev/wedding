@@ -83,6 +83,9 @@
       attending: attending(),
       email: form.elements.email.value.trim(),
       message: form.elements.message.value.trim(),
+      coaches: going
+        ? Array.prototype.map.call(form.querySelectorAll('input[name=coach]:checked'), function (c) { return c.value; })
+        : [],
       guests: Array.prototype.map.call(list.querySelectorAll('.guest'), function (g) {
         return {
           name: g.querySelector('[data-field=name]').value.trim(),

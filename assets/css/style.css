@@ -295,7 +295,9 @@ legend { font-family: var(--serif); font-size: 1.45rem; font-weight: 400; margin
   text-decoration: underline;
 }
 
-.declining .meal-field { display: none; }
+.declining .meal-field,
+.declining .attending-only { display: none; }
+.fieldset-hint { margin: 0 0 0.75rem; }
 .validated :invalid { border-color: var(--error); }
 #rsvp-status.error { color: var(--error); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

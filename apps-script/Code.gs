@@ -7,9 +7,16 @@
  */
 
 const SHEET_NAME = 'RSVPs';
+// Coach ids from _data/wedding.yml → sheet column titles. Keep the two in step.
+const COACHES = {
+  to_wedding: 'Coach: Kraków → wedding',
+  church_to_reception: 'Coach: church → reception',
+  back_to_krakow: 'Coach: back to Kraków'
+};
 const HEADERS = [
-  'Submitted', 'Household ID', 'Attending', 'Guest name',
-  'Meal', 'Dietary needs', 'Email', 'Message', 'Language'
+  'Submitted', 'Household ID', 'Attending', 'Guest name', 'Meal', 'Dietary needs',
+  ...Object.values(COACHES),
+  'Email', 'Message', 'Language'
 ];
 const MAX_GUESTS = 20;
 
@@ -22,6 +29,9 @@ function doPost(e) {
     const submitted = new Date();
     const household = Utilities.getUuid().slice(0, 8);
     const guests = Array.isArray(data.guests) && data.guests.length ? data.guests : [{}];
+    const coaches = Array.isArray(data.coaches) ? data.coaches : [];
+    // The coach choice is per RSVP; repeat it on each guest's row so seats can be counted.
+    const coachCells = Object.keys(COACHES).map(id => (coaches.includes(id) ? 'yes' : ''));
 
     const rows = guests.slice(0, MAX_GUESTS).map(g => [
       submitted,
@@ -30,6 +40,7 @@ function doPost(e) {
       clean_(g.name),
       clean_(g.meal),
       clean_(g.dietary),
+      ...coachCells,
       clean_(data.email),
       clean_(data.message),
       clean_(data.lang)

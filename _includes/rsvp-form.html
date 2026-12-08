@@ -20,6 +20,13 @@
       <button type="button" id="add-guest" class="link">{{ r.add_guest }}</button>
     </fieldset>
 
+    <fieldset class="attending-only">
+      <legend>{{ r.coach_q }}</legend>
+      <small class="fieldset-hint">{{ r.coach_hint }}</small>
+      {% for c in site.data.wedding.coaches %}<label class="choice"><input type="checkbox" name="coach" value="{{ c.id }}"> {{ c[page.lang] }}</label>
+      {% endfor %}
+    </fieldset>
+
     <label>{{ r.email }}
       <input type="email" name="email" required autocomplete="email">
       <small>{{ r.email_hint }}</small>

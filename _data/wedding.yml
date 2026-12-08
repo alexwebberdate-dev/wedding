@@ -14,3 +14,16 @@ meals:
   - id: kids
     en: Children's menu
     pl: Menu dziecięce
+
+# Coach transfers offered on the RSVP form.
+# `id` must match COACHES in apps-script/Code.gs, which turns each into a sheet column.
+coaches:
+  - id: to_wedding
+    en: From Kraków to the wedding
+    pl: Z Krakowa na wesele
+  - id: church_to_reception
+    en: From the church to the reception
+    pl: Z kościoła na przyjęcie
+  - id: back_to_krakow
+    en: Back to Kraków after the wedding
+    pl: Powrót do Krakowa po weselu

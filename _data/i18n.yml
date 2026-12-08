@@ -29,6 +29,8 @@ en:
     dietary: Allergies or dietary needs
     add_guest: "+ Add another guest"
     remove_guest: Remove
+    coach_q: "Would you like seats on our coaches?"
+    coach_hint: "Tick any you'd like. We'll save a seat for everyone in your party. If some of you need something different, tell us in the message below."
     message: "Message for the couple (optional)"
     submit: Send RSVP
     sending: "Sending…"
@@ -67,6 +69,8 @@ pl:
     dietary: Alergie lub wymagania dietetyczne
     add_guest: "+ Dodaj kolejną osobę"
     remove_guest: Usuń
+    coach_q: "Czy chcecie skorzystać z naszych autokarów?"
+    coach_hint: "Zaznaczcie wybrane przejazdy. Zarezerwujemy miejsca dla wszystkich osób z Waszej grupy. Jeśli ktoś potrzebuje czegoś innego, napiszcie nam w wiadomości poniżej."
     message: "Wiadomość dla Pary Młodej (opcjonalnie)"
     submit: Wyślij odpowiedź
     sending: "Wysyłanie…"
