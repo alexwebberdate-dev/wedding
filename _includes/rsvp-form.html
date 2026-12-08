@@ -63,5 +63,5 @@
   </template>
 
   <script>window.RSVP_TEXT = {{ r | jsonify }};</script>
-  <script src="{{ '/assets/js/rsvp.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/rsvp.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </section>
