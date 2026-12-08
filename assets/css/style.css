@@ -144,6 +144,14 @@ main.page-home { max-width: none; padding: 0 0 4rem; }
   margin: 0.15em 0 0.3em;
 }
 .hero h1 .word { white-space: nowrap; }   /* never split Webber-Date at the hyphen */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  margin: 0;
+  opacity: 0.85;
+}
 .when { font-family: var(--serif); font-size: 1.45rem; line-height: 1.35; margin: 0 0 1.75rem; }
 .hero .btn { background: #c4385b; color: #fff; }
 
