@@ -1,7 +1,13 @@
 {% assign t = site.data.i18n[page.lang] %}
 {% assign navpages = site.pages | where: "lang", page.lang | where_exp: "p", "p.order" | sort: "order" %}
 <header class="site-header">
-  <a class="brand" href="{{ '/' | append: page.lang | append: '/' | relative_url }}">{{ site.couple }}</a>
+  <a class="brand" href="{{ '/' | append: page.lang | append: '/' | relative_url }}">
+    <picture>
+      <source srcset="{{ '/assets/img/monogram-light.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
+      <img src="{{ '/assets/img/monogram.svg' | relative_url }}" alt="" width="40" height="40">
+    </picture>
+    {{ site.couple }}
+  </a>
   <nav aria-label="Main">
     {% for p in navpages %}
       <a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ t.nav[p.ref] }}</a>

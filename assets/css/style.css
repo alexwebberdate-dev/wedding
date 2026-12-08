@@ -1,26 +1,30 @@
+/* Colours sampled from the invitation artwork */
 :root {
-  --bg: #faf7f2;
-  --surface: #ffffff;
-  --text: #2b2724;
-  --muted: #6f675f;
-  --accent: #8a6d4b;
+  --bg: #fdfbed;          /* cream */
+  --surface: #fffef8;
+  --text: #481d29;        /* oxblood */
+  --muted: #7d5862;
+  --accent: #c4385b;      /* church raspberry */
   --accent-ink: #ffffff;
-  --line: #e6dfd4;
+  --line: #eadfd3;
   --error: #b3261e;
+  --sky: #a6dde7;         /* duck-egg blue from the illustration */
+  --hero-ink: #481d29;    /* hero text stays oxblood on the blue in both themes */
   --radius: 10px;
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
+/* Dark mode follows the designer's light-on-oxblood colourway */
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1c1a18;
-    --surface: #25221f;
-    --text: #efe9e1;
-    --muted: #a89f94;
-    --accent: #c9a77c;
-    --accent-ink: #1c1a18;
-    --line: #3a3530;
+    --bg: #250a11;
+    --surface: #32121a;
+    --text: #f6efe6;
+    --muted: #c8a9b1;
+    --accent: #f2a7bd;
+    --accent-ink: #250a11;
+    --line: #4a2430;
     --error: #f2b8b5;
   }
 }
@@ -57,12 +61,16 @@ h2 { font-size: 1.7rem; margin-top: 2.2rem; }
   border-bottom: 1px solid var(--line);
 }
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   font-family: var(--serif);
   font-size: 1.5rem;
   font-weight: 600;
   color: var(--text);
   text-decoration: none;
 }
+.brand img { display: block; width: 40px; height: 40px; }
 .site-header nav {
   display: flex;
   flex-wrap: wrap;
@@ -97,16 +105,77 @@ main {
   padding: 2.5rem 16px 4rem;
 }
 
-.hero { text-align: center; padding: 3rem 0 2rem; }
-.hero h1 { font-size: clamp(3rem, 10vw, 5rem); margin: 0.1em 0 0.2em; }
+/* ---------- Home hero ---------- */
+/* The home page runs edge to edge; its text block gets the usual column width. */
+main.page-home { max-width: none; padding: 0 0 4rem; }
+.home-prose { max-width: 720px; margin: 0 auto; padding: 2.5rem 16px 0; }
+
+.hero {
+  --hero-h: 760px;                     /* desktop height; the pattern strips are sized from it */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  background: var(--sky);
+  color: var(--hero-ink);
+  overflow: hidden;
+}
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.5rem 16px 2.75rem;
+  text-align: center;
+}
+.hero-art {
+  display: block;
+  width: min(100%, 420px);
+  height: auto;
+}
+.hero-text { max-width: 26rem; }
+.hero h1 {
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(2.6rem, 9vw, 4.4rem);
+  line-height: 1.05;
+  margin: 0.15em 0 0.3em;
+}
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.18em;
   font-size: 0.8rem;
-  color: var(--muted);
   margin: 0;
+  opacity: 0.85;
 }
-.when { font-family: var(--serif); font-size: 1.4rem; margin: 0 0 2rem; }
+.when { font-family: var(--serif); font-size: 1.45rem; line-height: 1.35; margin: 0 0 1.75rem; }
+.hero .btn { background: #c4385b; color: #fff; }
+
+/* Tablet and up: illustration beside the text */
+@media (min-width: 760px) {
+  .hero { min-height: var(--hero-h); align-items: center; }
+  .hero-inner {
+    flex-direction: row;
+    gap: 3.5rem;
+    padding: 3rem 2rem;
+    text-align: left;
+  }
+  .hero-art { width: 440px; flex-shrink: 0; }
+}
+
+/* Wide screens: dove and deer strips from the invitation down both edges */
+.strip { display: none; }
+@media (min-width: 1320px) {
+  .strip {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: calc(var(--hero-h) * 440 / 1240);
+    background: url("../img/strip.jpg") center / cover no-repeat;
+  }
+  .strip-left { left: 0; }
+  .strip-right { right: 0; transform: scaleX(-1); }
+}
 
 .btn {
   display: inline-block;
@@ -159,6 +228,7 @@ main {
   font-size: 1.15rem;
 }
 .site-footer p { margin: 0.2rem 0; }
+.footer-wreath { display: block; width: 220px; height: auto; margin: 0 auto 1rem; }
 
 /* ---------- RSVP form ---------- */
 form label { display: block; margin: 1rem 0; font-weight: 500; }
