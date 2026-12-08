@@ -8,7 +8,6 @@ layout: default
   <div class="hero-inner">
     <img class="hero-art" src="{{ '/assets/img/church.jpg' | relative_url }}" width="695" height="987" alt="{{ t.home.art_alt }}">
     <div class="hero-text">
-      <p class="eyebrow">{{ t.home.eyebrow }}</p>
       {%- comment -%} One full name per line; "&" stays with the second name and each word stays whole {%- endcomment -%}
       {% assign names = site.couple | split: " & " %}
       <h1>{% for n in names %}{% if forloop.first %}{% assign lead = '<span class="word">' %}{% else %}<br>{% assign lead = '<span class="word">&amp;&nbsp;' %}{% endif %}{{ n | split: " " | join: '</span> <span class="word">' | prepend: lead | append: '</span>' }}{% endfor %}</h1>

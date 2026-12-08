@@ -10,7 +10,6 @@ en:
     rsvp: RSVP
   months: [January, February, March, April, May, June, July, August, September, October, November, December]
   home:
-    eyebrow: "We're getting married"
     art_alt: "Illustration of the wooden Church of St Michael the Archangel in Dębno, with our A&A monogram"
   footer: "We can't wait to celebrate with you."
   rsvp:
@@ -50,7 +49,6 @@ pl:
     rsvp: Potwierdzenie
   months: [stycznia, lutego, marca, kwietnia, maja, czerwca, lipca, sierpnia, września, października, listopada, grudnia]
   home:
-    eyebrow: "Bierzemy ślub"
     art_alt: "Ilustracja drewnianego Kościoła św. Michała Archanioła w Dębnie z naszym monogramem A&A"
   footer: "Nie możemy się doczekać, by świętować razem z Wami."
   rsvp:
