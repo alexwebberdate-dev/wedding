@@ -10,7 +10,7 @@ venue:
 
 # Paste your Google Apps Script web app URL here (see README, step 2).
 # Until it's set, the RSVP form shows a "not connected" message.
-rsvp_endpoint: ""
+rsvp_endpoint: "https://script.google.com/macros/s/AKfycbxnNZ2TfITB-ex8ctHX7kNPY-IssJSyhE0xerQNhD946Uqfhg3RdVFupZd_YEsPOQ25/exec"
 
 # Largest party one RSVP can include
 max_guests: 6
